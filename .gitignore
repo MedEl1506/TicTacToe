@@ -1,16 +1,10 @@
-# Python-specific
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-
-# PyInstaller build files
 build/
 *.spec
-
-# Virtual environments
 venv/
 env/
-
-# Optionally ignore large .exe (uncomment if tictactoe.exe is >100MB)
+# Uncomment if tictactoe.exe is >100MB
 # dist/
